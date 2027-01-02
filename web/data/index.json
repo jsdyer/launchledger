@@ -1,9 +1,16 @@
 {
   "schemaVersion": 1,
   "firstCapturedAt": "2026-11-23T08:07:37Z",
-  "lastSuccessfulAt": "2027-01-01T13:55:38Z",
+  "lastSuccessfulAt": "2027-01-02T07:48:03Z",
   "retentionLimit": 120,
   "captures": [
+    {
+      "file": "20270102T074803Z-4f062973.json",
+      "capturedAt": "2027-01-02T07:48:03Z",
+      "count": 55,
+      "partial": false,
+      "sha256": "4f062973b6aec2084fe7956c051371c28f8857ea2e6c10822a23b2ebf7b9d775"
+    },
     {
       "file": "20270101T135538Z-3ed43e42.json",
       "capturedAt": "2027-01-01T13:55:38Z",
